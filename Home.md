@@ -11,6 +11,9 @@
 사용자가 버튼을 누르고 말을 하면, 텍스트로 변환후 서버로 전송, 서버에서는 텍스트에서 감정을 추출해서 응답한다.<br>
 텍스트와 응답된 감정을 테이블뷰에 표시한다.<br>
 
+![emotiongif](https://user-images.githubusercontent.com/69573768/142913940-638d99f2-4af9-4692-9bde-da5a35f31148.gif)
+
+
 #### Speech to Text
 apple의 Speech framework 사용
 
