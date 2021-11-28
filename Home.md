@@ -1,3 +1,5 @@
+## 첫번째 버전
+
 ### 개발환경: Xcode 13, target: iOS 14.0 ~
 
 ### 개발언어: Swift
@@ -21,6 +23,13 @@ apple의 Speech framework 사용
 rest (post) 방식으로 통신
 
 
+## 두번째 버전
+
+### 사용한 외부 라이브러리: firebase (채팅구현을 위해서 firebase/store를 사용하였다)
+
+첫번째 버전에서 채팅기능만 추가한 버전이다.
+
+![firebaseChatting](https://user-images.githubusercontent.com/69573768/143764771-42ee831c-4e35-4019-a852-ea616e03f3e9.gif)
 
 #### 개선사항
 1. 모델의 정확도를 높이는 방법 
