@@ -29,7 +29,7 @@ rest (post) 방식으로 통신
 
 첫번째 버전에서 채팅기능만 추가한 버전이다.
 
-![firebaseChatting](https://user-images.githubusercontent.com/69573768/143764771-42ee831c-4e35-4019-a852-ea616e03f3e9.gif)
+![emotionChatting](https://user-images.githubusercontent.com/69573768/143764841-c52f4d35-58a7-4065-bf5c-5e7b7b752c6e.gif)
 
 #### 개선사항
 1. 모델의 정확도를 높이는 방법 
